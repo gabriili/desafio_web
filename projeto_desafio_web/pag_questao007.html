@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Questão 1</title>
+</head>
+<body>
+  <h2>Verificar se número é divisível por 3 e 7</h2>
+  <input type="number" id="num" placeholder="Digite um número">
+  <button onclick="verificar()">Verificar</button>
+  <p id="resultado"></p>
+
+  <script>
+    function verificar() {
+      let num = parseInt(document.getElementById("num").value);
+      if (num % 3 === 0 && num % 7 === 0) {
+        document.getElementById("resultado").innerText = num + " é divisível por 3 e 7";
+      } else {
+        document.getElementById("resultado").innerText = num + " NÃO é divisível por 3 e 7";
+      }
+    }
+  </script>
+</body>
+</html>

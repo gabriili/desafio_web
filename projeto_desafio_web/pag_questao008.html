@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Questão 2</title>
+</head>
+<body>
+  <h2>Validação de acesso</h2>
+  <input type="text" id="codigo" placeholder="Código de acesso">
+  <input type="password" id="senha" placeholder="Senha">
+  <button onclick="validar()">Validar</button>
+  <p id="resultado"></p>
+
+  <script>
+    function validar() {
+      let codigo = document.getElementById("codigo").value;
+      let senha = document.getElementById("senha").value;
+      if (codigo === "ABCD1234" && senha === "1234") {
+        document.getElementById("resultado").innerText = "ACESSO PERMITIDO";
+      } else {
+        document.getElementById("resultado").innerText = "ACESSO NEGADO";
+      }
+    }
+  </script>
+</body>
+</html>

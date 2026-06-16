@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Questão 3</title>
+</head>
+<body>
+  <h2>Calcular valor de venda</h2>
+  <input type="text" id="produto" placeholder="Nome do produto">
+  <input type="number" step="0.01" id="compra" placeholder="Valor da compra (R$)">
+  <button onclick="calcular()">Calcular</button>
+  <p id="resultado"></p>
+
+  <script>
+    function calcular() {
+      let produto = document.getElementById("produto").value;
+      let compra = parseFloat(document.getElementById("compra").value);
+      let venda;
+
+      if (compra < 10) venda = compra * 1.7;
+      else if (compra <= 30) venda = compra * 1.5;
+      else if (compra <= 50) venda = compra * 1.4;
+      else venda = compra * 1.3;
+
+      document.getElementById("resultado").innerText = produto + " - Valor da venda: R$" + venda.toFixed(2);
+    }
+  </script>
+</body>
+</html>
